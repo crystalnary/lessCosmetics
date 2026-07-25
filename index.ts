@@ -73,15 +73,13 @@ export default definePlugin({
 
     start() {
         this.styleElement = document.createElement("style");
-        this.styleElement.id = "sobercord-styles";
+        this.styleElement.id = "lesscosmetics-styles";
         this.styleElement.textContent = this.getCSS();
         document.head.appendChild(this.styleElement);
-        console.log("Sobered up!");
     },
 
     stop() {
         this.styleElement?.remove();
-        console.log("Sobered down!");
     },
 
     getCSS() {
