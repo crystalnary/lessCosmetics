@@ -152,8 +152,8 @@ export default definePlugin({
 
         if (settings.store.disableClanTags) {
             css += `
-                span:has(> [class*="chipletContainer"][class*="guildTag_"]),
-                span:has(> [class*="chipletContainer"] img[src*="/clan-badges/"]),
+                span:not([class]):has(> [class*="chipletContainer"][class*="guildTag_"]),
+                span:not([class]):has(> [class*="chipletContainer"] img[src*="/clan-badges/"]),
                 [class*="chipletContainer"][class*="guildTag_"],
                 [class*="chipletContainer"]:has(img[src*="/clan-badges/"]) {
                     display: none !important;
