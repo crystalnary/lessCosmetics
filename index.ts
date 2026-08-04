@@ -152,9 +152,10 @@ export default definePlugin({
 
         if (settings.store.disableClanTags) {
             css += `
-                [class*="guildTagContainer"],
-                [class*="clanTag"],
-                [class*="chipletContainer"][aria-label*="Server Tag"] {
+                span:has(> [class*="chipletContainer"][class*="guildTag_"]),
+                span:has(> [class*="chipletContainer"] img[src*="/clan-badges/"]),
+                [class*="chipletContainer"][class*="guildTag_"],
+                [class*="chipletContainer"]:has(img[src*="/clan-badges/"]) {
                     display: none !important;
                 }
             `;
